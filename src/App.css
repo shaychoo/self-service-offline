@@ -1,0 +1,106 @@
+.app-shell {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 2rem 1rem 3rem;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+header p {
+  color: #486581;
+  margin-top: 0.5rem;
+}
+
+.card-grid {
+  margin-top: 1.5rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1rem;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #d9e2ec;
+  border-radius: 12px;
+  padding: 1rem;
+}
+
+.card h2 {
+  font-size: 1rem;
+  margin: 0;
+  color: #334e68;
+}
+
+.value {
+  margin: 0.75rem 0 0;
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #102a43;
+}
+
+.meta {
+  margin-top: 0.5rem;
+  color: #627d98;
+}
+
+.actions {
+  margin-top: 1rem;
+}
+
+.actions button {
+  border: none;
+  border-radius: 10px;
+  padding: 0.7rem 1rem;
+  background: #0f766e;
+  color: #f0fdfa;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.actions button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.table-section {
+  margin-top: 1.5rem;
+}
+
+.table-section h2 {
+  margin: 0 0 0.75rem;
+  color: #334e68;
+  font-size: 1.1rem;
+}
+
+.table-wrap {
+  background: #ffffff;
+  border: 1px solid #d9e2ec;
+  border-radius: 12px;
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 640px;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 0.7rem 0.8rem;
+  border-bottom: 1px solid #e6edf5;
+  font-size: 0.92rem;
+}
+
+th {
+  color: #102a43;
+  background: #f7fbff;
+}
+
+tbody tr:last-child td {
+  border-bottom: none;
+}

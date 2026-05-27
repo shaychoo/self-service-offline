@@ -1,0 +1,17 @@
+{
+  "name": "Self Service Offline",
+  "short_name": "SS Offline",
+  "description": "Offline-first internal self-service application",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f3f7fb",
+  "theme_color": "#0f766e",
+  "run_on_os_login": "allowed",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
