@@ -1,0 +1,76 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "userId": 1,
+      "title": "Quarterly account health summary",
+      "body": "All monitored branches are healthy. Two require password policy reminders next week."
+    },
+    {
+      "id": 2,
+      "userId": 1,
+      "title": "Onboarding request backlog",
+      "body": "Three access requests are pending manager approval and one is waiting for HR verification."
+    },
+    {
+      "id": 3,
+      "userId": 2,
+      "title": "Cash handling checklist update",
+      "body": "Updated the daily close checklist with dual-signoff for discrepancy records above threshold."
+    },
+    {
+      "id": 4,
+      "userId": 2,
+      "title": "Inventory reconciliation report",
+      "body": "Shelf count is aligned with ERP export except for two SKUs flagged for recount."
+    },
+    {
+      "id": 5,
+      "userId": 3,
+      "title": "Self-service kiosk maintenance",
+      "body": "Applied security patches and cleared stale sessions on all kiosks in branch cluster B."
+    },
+    {
+      "id": 6,
+      "userId": 3,
+      "title": "Document retention reminder",
+      "body": "Archive completed forms older than 90 days to reduce search latency in operations dashboard."
+    },
+    {
+      "id": 7,
+      "userId": 4,
+      "title": "Shift handover notes",
+      "body": "Outstanding items include pending refund audits and one unresolved terminal connectivity check."
+    },
+    {
+      "id": 8,
+      "userId": 4,
+      "title": "Customer escalation trends",
+      "body": "Most escalations this week were linked to delayed statement generation during peak hours."
+    },
+    {
+      "id": 9,
+      "userId": 5,
+      "title": "Audit prep checklist",
+      "body": "Collected branch logs, access records, and transaction exceptions for internal compliance review."
+    },
+    {
+      "id": 10,
+      "userId": 5,
+      "title": "Service restoration postmortem",
+      "body": "Root cause was an expired certificate on an internal gateway; rotation automation has been added."
+    },
+    {
+      "id": 11,
+      "userId": 6,
+      "title": "Branch network failover drill",
+      "body": "Failover completed in under four minutes with no data loss in local sync queues."
+    },
+    {
+      "id": 12,
+      "userId": 6,
+      "title": "Policy acknowledgment campaign",
+      "body": "92 percent of staff signed the updated policy; reminders scheduled for remaining users."
+    }
+  ]
+}

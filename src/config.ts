@@ -5,7 +5,7 @@ export const API_BASE_URL = import.meta.env.VITE_API_BASE_URL ?? '/api'
 export const DATASET_ENDPOINT = `${API_BASE_URL}/dataset`
 
 export const DUMMY_API_BASE_URL =
-	import.meta.env.VITE_DUMMY_API_BASE_URL ?? 'https://jsonplaceholder.typicode.com'
+	import.meta.env.VITE_DUMMY_API_BASE_URL ?? 'http://127.0.0.1:3001'
 export const DUMMY_RESOURCE = import.meta.env.VITE_DUMMY_RESOURCE ?? 'posts'
 export const DUMMY_CHUNK_SIZE = Math.max(
 	1,
